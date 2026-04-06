@@ -27,8 +27,8 @@ export default function RootLayout({ children }) {
         <h1>Header</h1>
         <div>
           <Link href="/">Home</Link>|
-          <Link href="/about">About</Link>|
-          <Link href="/contact">Contact</Link>
+          <Link href="/pages/about">About</Link>|
+          <Link href="/pages/contact">Contact</Link>
         </div>
         <hr />
         {children}
